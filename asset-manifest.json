@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Textify/static/css/main.2f234f05.css",
+    "main.js": "/Textify/static/js/main.532098c3.js",
+    "index.html": "/Textify/index.html",
+    "main.2f234f05.css.map": "/Textify/static/css/main.2f234f05.css.map",
+    "main.532098c3.js.map": "/Textify/static/js/main.532098c3.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2f234f05.css",
+    "static/js/main.532098c3.js"
+  ]
+}

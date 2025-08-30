@@ -29,23 +29,26 @@ function App() {
       setMode('dark');
       document.body.style.backgroundColor = '#042743';
       showAlert("Dark mode has been enabled", "success");
-      document.title = 'TextUtils - Dark Mode';
+      // --- UPDATED BROWSER TAB TITLE ---
+      document.title = 'Textify - Dark Mode';
     } else {
       setMode('light');
       document.body.style.backgroundColor = 'white';
       showAlert("Light mode has been enabled", "success");
-      document.title = 'TextUtils - Light Mode';
+      // --- UPDATED BROWSER TAB TITLE ---
+      document.title = 'Textify - Light Mode';
     }
   };
 
   return (
     <Router>
-      <Navbar title="TextUtils" mode={mode} toggleMode={toggleMode} />
+      {/* --- UPDATED NAVBAR TITLE PROP --- */}
+      <Navbar title="Textify" aboutText="About" mode={mode} toggleMode={toggleMode} />
       <Alert alert={alert} />
       <div className="container my-3">
         <Switch>
           <Route exact path="/about">
-            <About />
+            <About mode={mode} />
           </Route>
           <Route exact path="/">
             <TextForm
@@ -61,3 +64,4 @@ function App() {
 }
 
 export default App;
+
